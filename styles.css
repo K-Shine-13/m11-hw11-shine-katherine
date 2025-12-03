@@ -1,0 +1,90 @@
+body {
+    background-color: #000000;
+    background-image: url("https://www.toptal.com/designers/subtlepatterns/uploads/spiration-dark.png");
+    background-blend-mode: lighten;
+    color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+p{
+    color: #fff;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+
+h2 {
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+h3,
+h4 {
+    font-family: Georgia, serif;
+    margin-top: 20px;
+}
+
+.accent-green {
+    color: #5bd48b;
+}
+
+.card {
+    background-color: #263d2d;
+    border: 1px solid #a7ffb3;
+    box-shadow: 0 4px 8px black;
+}
+
+.card-img-top {
+  object-fit: cover;
+  height: 180px;
+}
+
+.btn-green {
+    background-color: #3fa76a;
+    border: none;
+    color: #fff;
+    margin-top: 20px;
+}
+
+.btn-green:hover {
+    background-color: #5bd48b;
+}
+
+header {
+    background-color: #000000;
+    color: #c0ffb8;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.navbar {
+    background-color: #263d2d;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #c0ffb8;
+}
+
+
+main {
+    padding: 20px;
+}
+
+.carousel-img {
+  max-height: 600px;
+  object-fit: cover;
+  width: auto;
+  border-radius: 8px;
+  padding-bottom: 60px;
+}
+
+@media (max-width: 576px) {
+  .carousel-item img {
+    max-height: 280px;
+  }
+}
